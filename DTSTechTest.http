@@ -1,0 +1,6 @@
+@DTSTechTest_HostAddress = http://localhost:5201
+
+GET {{DTSTechTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
